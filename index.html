@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>皺梅｜電子獎狀</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- 品牌 LOGO -->
+    <img src="images/logo.png" alt="皺梅 LOGO" class="logo">
+
+    <h1>電子獎狀</h1>
+    <h2>拯救地球的梅森者</h2>
+
+    <p class="intro">
+      請輸入瓶身上的序號，查看你的專屬電子獎狀
+    </p>
+
+    <!-- 輸入序號 -->
+    <input type="text" id="codeInput" placeholder="請輸入序號">
+    <button onclick="showCertificate()">確認</button>
+
+    <!-- 獎狀顯示區 -->
+    <div id="certificateArea" class="hidden">
+      <p class="congrats">
+        恭喜你！<br>
+        你已成為支持台灣在地黃豆與循環經濟的<br>
+        <strong>梅森者</strong>
+      </p>
+
+      <a href="certificate/example.pdf" target="_blank">
+        查看電子獎狀（PDF）
+      </a>
+
+      <a href="https://www.twsoybean.com.tw/" target="_blank">
+        了解更多品牌故事
+      </a>
+    </div>
+
+  </div>
+
+  <!-- 連接程序碼 -->
+  <script src="script.js"></script>
+
+</body>
+</html>

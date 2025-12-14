@@ -1,0 +1,57 @@
+body {
+  font-family: "Noto Sans TC", sans-serif;
+  background: #f5f3ef;
+  text-align: center;
+}
+
+.container {
+  background: #ffffff;
+  width: 90%;
+  max-width: 420px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.logo {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 22px;
+}
+
+h2 {
+  font-size: 18px;
+  color: #6b4e2e;
+}
+
+.intro {
+  font-size: 14px;
+  margin: 20px 0;
+}
+
+input {
+  width: 80%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 8px 20px;
+  background: #6b4e2e;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+.congrats {
+  margin-top: 20px;
+  line-height: 1.8;
+}
